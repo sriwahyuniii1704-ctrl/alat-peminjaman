@@ -62,9 +62,6 @@ Repository UPI
 👉 Repository ini adalah proyek aplikasi bernama “alat-peminjaman” yang kemungkinan besar berupa sistem peminjaman alat/barang, terdiri dari komponen backend dan frontend — namun saat ini belum ada deskripsi/README yang menjelaskan fitur, penggunaan, atau cara instalasi. 
 GitHub
 
-Kalau kamu mau, aku bisa bantu jelaskan fungsi file-filenya secara detail, atau cara menjalankan proyek ini di komputermu (mis. dengan langkah instalasi frontend/backend).
-
-
 📌 Struktur yang Ada di Repo
 Folder utama yang muncul adalah: 
 GitHub
